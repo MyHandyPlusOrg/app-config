@@ -1,12 +1,12 @@
 {
   "android": {
-    "min_build": 0,
+    "min_build": 10146,
     "store_url": "https://play.google.com/store/apps/details?id=com.myhandyplus",
-    "blocked_builds": [10141]
+    "blocked_builds": []
   },
   "ios": {
-    "min_build": 0,
+    "min_build": 10146,
     "store_url": "https://apps.apple.com/app/id1585983742",
-    "blocked_builds": [10141]
+    "blocked_builds": []
   }
 }
